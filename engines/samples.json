@@ -1,0 +1,194 @@
+{
+  "samples": [
+    {
+      "id": "global-product",
+      "name": "Global Product Sync",
+      "description": "Four cities across US, Europe, and India with a clean weekday overlap and realistic busy blocks.",
+      "meetingDurationMinutes": 45,
+      "startDate": "2026-05-11",
+      "endDate": "2026-05-13",
+      "stepMinutes": 30,
+      "flexMinutes": 60,
+      "participants": [
+        {
+          "id": "maya",
+          "name": "Maya Patel",
+          "timezone": "America/New_York",
+          "workStart": "09:00",
+          "workEnd": "17:30",
+          "busySlots": [
+            { "date": "2026-05-11", "start": "09:00", "end": "10:00", "title": "Weekly Design Critique" },
+            { "date": "2026-05-11", "start": "11:00", "end": "12:00", "title": "1:1 with VP Product" },
+            { "date": "2026-05-12", "start": "09:30", "end": "10:30", "title": "Customer Interview" }
+          ]
+        },
+        {
+          "id": "oliver",
+          "name": "Oliver Grant",
+          "timezone": "Europe/London",
+          "workStart": "09:00",
+          "workEnd": "17:30",
+          "busySlots": [
+            { "date": "2026-05-11", "start": "14:00", "end": "15:00", "title": "Architecture Review" },
+            { "date": "2026-05-12", "start": "13:30", "end": "14:30", "title": "Lunch & Learn" },
+            { "date": "2026-05-13", "start": "14:00", "end": "15:30", "title": "Board Deck Prep" }
+          ]
+        },
+        {
+          "id": "ananya",
+          "name": "Ananya Rao",
+          "timezone": "Asia/Kolkata",
+          "workStart": "09:30",
+          "workEnd": "19:00",
+          "busySlots": [
+            { "date": "2026-05-11", "start": "19:00", "end": "20:00", "title": "Release Handover" },
+            { "date": "2026-05-12", "start": "18:00", "end": "18:30", "title": "QA Sign-off" }
+          ]
+        },
+        {
+          "id": "clara",
+          "name": "Clara Lindqvist",
+          "timezone": "Europe/Berlin",
+          "workStart": "08:30",
+          "workEnd": "17:00",
+          "busySlots": [
+            { "date": "2026-05-11", "start": "15:30", "end": "16:30", "title": "Frontend Guild" },
+            { "date": "2026-05-13", "start": "16:00", "end": "17:00", "title": "Hiring Debrief" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dst-mismatch",
+      "name": "DST Mismatch Week (US vs EU)",
+      "description": "In late March 2026, New York is already on EDT (UTC-4) while London is still on GMT (UTC+0) and Berlin is CET (UTC+1).",
+      "meetingDurationMinutes": 60,
+      "startDate": "2026-03-23",
+      "endDate": "2026-03-25",
+      "stepMinutes": 30,
+      "flexMinutes": 60,
+      "participants": [
+        {
+          "id": "david",
+          "name": "David Chen",
+          "timezone": "America/New_York",
+          "workStart": "09:00",
+          "workEnd": "17:00",
+          "busySlots": [
+            { "date": "2026-03-23", "start": "10:00", "end": "11:00", "title": "Sprint Kickoff" },
+            { "date": "2026-03-24", "start": "09:00", "end": "10:00", "title": "Engineering Standup" }
+          ]
+        },
+        {
+          "id": "elena",
+          "name": "Elena Brooks",
+          "timezone": "Europe/London",
+          "workStart": "09:00",
+          "workEnd": "17:30",
+          "busySlots": [
+            { "date": "2026-03-23", "start": "15:00", "end": "16:00", "title": "Security Audit" },
+            { "date": "2026-03-24", "start": "14:00", "end": "15:00", "title": "Vendor Sync" }
+          ]
+        },
+        {
+          "id": "lukas",
+          "name": "Lukas Weber",
+          "timezone": "Europe/Berlin",
+          "workStart": "09:00",
+          "workEnd": "17:30",
+          "busySlots": [
+            { "date": "2026-03-23", "start": "14:00", "end": "15:00", "title": "Infra Triage" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-spring-forward",
+      "name": "US Spring Forward Transition",
+      "description": "Includes Sunday March 8, 2026 when America/New_York and America/Los_Angeles skip 02:00 to 03:00 while Tokyo stays JST.",
+      "meetingDurationMinutes": 60,
+      "startDate": "2026-03-07",
+      "endDate": "2026-03-10",
+      "stepMinutes": 30,
+      "flexMinutes": 120,
+      "participants": [
+        {
+          "id": "sophia",
+          "name": "Sophia Martinez",
+          "timezone": "America/Los_Angeles",
+          "workStart": "09:00",
+          "workEnd": "17:30",
+          "busySlots": [
+            { "date": "2026-03-09", "start": "10:00", "end": "11:30", "title": "Roadmap Workshop" },
+            { "date": "2026-03-09", "start": "14:00", "end": "16:00", "title": "Partner Demo" }
+          ]
+        },
+        {
+          "id": "noah",
+          "name": "Noah Williams",
+          "timezone": "America/New_York",
+          "workStart": "09:00",
+          "workEnd": "17:30",
+          "busySlots": [
+            { "date": "2026-03-09", "start": "09:00", "end": "10:30", "title": "Quarterly Ops" }
+          ]
+        },
+        {
+          "id": "kenji",
+          "name": "Kenji Takahashi",
+          "timezone": "Asia/Tokyo",
+          "workStart": "09:00",
+          "workEnd": "18:00",
+          "busySlots": [
+            { "date": "2026-03-10", "start": "09:00", "end": "10:00", "title": "Tokyo Morning Standup" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clash-fallback",
+      "name": "Packed Calendar (Clash Fallback)",
+      "description": "No single window is free for all three participants, demonstrating best-option ranking and clash reporting.",
+      "meetingDurationMinutes": 60,
+      "startDate": "2026-06-08",
+      "endDate": "2026-06-08",
+      "stepMinutes": 30,
+      "flexMinutes": 0,
+      "participants": [
+        {
+          "id": "amira",
+          "name": "Amira Hassan",
+          "timezone": "Europe/London",
+          "workStart": "09:00",
+          "workEnd": "17:00",
+          "busySlots": [
+            { "date": "2026-06-08", "start": "09:00", "end": "12:00", "title": "Deep Work Block" },
+            { "date": "2026-06-08", "start": "12:00", "end": "15:00", "title": "Client Summit" },
+            { "date": "2026-06-08", "start": "15:00", "end": "17:00", "title": "Executive Review" }
+          ]
+        },
+        {
+          "id": "ethan",
+          "name": "Ethan Miller",
+          "timezone": "America/New_York",
+          "workStart": "09:00",
+          "workEnd": "17:00",
+          "busySlots": [
+            { "date": "2026-06-08", "start": "09:00", "end": "11:00", "title": "Platform Migration" },
+            { "date": "2026-06-08", "start": "13:00", "end": "14:00", "title": "Lunch Hold" }
+          ]
+        },
+        {
+          "id": "priya",
+          "name": "Priya Nair",
+          "timezone": "Asia/Kolkata",
+          "workStart": "09:00",
+          "workEnd": "17:30",
+          "busySlots": [
+            { "date": "2026-06-08", "start": "14:00", "end": "16:30", "title": "System Design Interview" }
+          ]
+        }
+      ]
+    }
+  ]
+}

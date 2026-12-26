@@ -1,0 +1,6 @@
+{
+  "name": "Smart Meeting Scheduler",
+  "description": "Deterministic global meeting scheduler powered by Python 3 and C++20 engines with full DST handling, early/late hour flags, clash fallback, and unit tests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
